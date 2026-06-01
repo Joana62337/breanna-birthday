@@ -18,7 +18,42 @@
     --foreground: #ededed;
   }
 }
+@keyframes sway {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(10deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(-10deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+.candy-stripe {
+  background: repeating-linear-gradient(
+    -45deg,
+    #ff6eb4,
+    #ff6eb4 10px,
+    #ffd93d 10px,
+    #ffd93d 20px
+  );
+  animation: stripeMove 1s linear infinite;
+}
 
+@keyframes stripeMove {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 28px 0;
+  } /* 20px * √2 ≈ 28px for seamless loop */
+}
 body {
   background: var(--background);
   color: var(--foreground);
