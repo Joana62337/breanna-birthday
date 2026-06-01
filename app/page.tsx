@@ -206,7 +206,7 @@ export default function BirthdayPage() {
       style: {
         top: `${Math.random() * 90}%`,
         left: `${Math.random() * 95}%`,
-        fontSize: `${2 + Math.random() * 4}rem`,
+        fontSize: `clamp(1.2rem, ${1.5 + Math.random() * 2}vw, 4rem)`,
         animation: `${Math.random() > 0.5 ? "float" : "float2"} ${3 + Math.random() * 3}s ease-in-out infinite`,
         animationDelay: `${Math.random() * 3}s`,
         opacity: 0.2 + Math.random() * 0.1,
@@ -310,7 +310,7 @@ export default function BirthdayPage() {
       <div className="relative z-10 max-w-5xl mx-auto px-6 py-12">
         {/* Title */}
         <div className="text-center mb-4">
-          <div className="flex gap-4 justify-center text-5xl z-10 mb-8">
+          <div className="flex gap-4 justify-center lg:text-5xl md:text-4xl text-3xl z-10 mb-8">
             {["🎈", "🎀", "🎊", "🎈", "🎉"].map((b, i) => (
               <span
                 key={i}
